@@ -16,6 +16,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 802 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Miso-tahini emulsion, 1 bowl: Whisk 2 tsp white miso, 1 tbsp tahini and 1 tsp rice vinegar in a serving bowl. In a pan on high, boil 350ml water with 1/4 tsp packet seasoning. Add 1 pack (85g) 3-minute instant noodles and 80g shredded cooked chicken; lower to medium-low and simmer 2 min. Add 50g baby spinach; stream in 1 large beaten egg and simmer 1 min, until set. Turn off heat. Whisk 3 tbsp hot broth into the miso paste, then add the pan's contents. Top with 1 tbsp sliced scallion and 1 tsp chili crisp. Variations: replace chicken with 80g cubed firm tofu, or tahini with 1 tbsp smooth peanut butter. Tips: loosen the paste first for creaminess; taste before adding more seasoning to keep salt balanced; eat immediately to keep noodles springy. The packet's instructions are now a first draft.";
 
